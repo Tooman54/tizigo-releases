@@ -52,7 +52,7 @@ ZIP निकालें और TiziGo को Applications में ले ज
 
 ## वेबसाइट और सहायता
 
-- वेबसाइट: [tizigo.net/hi](https://tizigo.net/hi/)
+- वेबसाइट: [tizigo.app/hi](https://tizigo.app/hi/)
 - डेवलपर: [VelikSoft Limited](https://veliksoft.com/hi)
 - सहायता: [admin@veliksoft.com](mailto:admin@veliksoft.com) · Telegram [@VelikSoft](https://t.me/VelikSoft) · WhatsApp [+852 5331 4846](https://wa.me/85253314846)
 

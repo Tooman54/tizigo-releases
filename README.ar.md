@@ -52,7 +52,7 @@
 
 ## الموقع والدعم
 
-- الموقع: [tizigo.net/ar](https://tizigo.net/ar/)
+- الموقع: [tizigo.app/ar](https://tizigo.app/ar/)
 - المطوّر: [VelikSoft Limited](https://veliksoft.com/ar)
 - الدعم: [admin@veliksoft.com](mailto:admin@veliksoft.com) · Telegram [@VelikSoft](https://t.me/VelikSoft) · WhatsApp [+852 5331 4846](https://wa.me/85253314846)
 

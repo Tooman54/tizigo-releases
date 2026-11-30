@@ -52,7 +52,7 @@ Zum Herunterladen ist keine GitHub-Anmeldung erforderlich.
 
 ## Website und Support
 
-- Website: [tizigo.net/de](https://tizigo.net/de/)
+- Website: [tizigo.app/de](https://tizigo.app/de/)
 - Entwickler: [VelikSoft Limited](https://veliksoft.com/de)
 - Support: [admin@veliksoft.com](mailto:admin@veliksoft.com) · Telegram [@VelikSoft](https://t.me/VelikSoft) · WhatsApp [+852 5331 4846](https://wa.me/85253314846)
 

@@ -52,7 +52,7 @@ ZIPを展開し、TiziGoを「アプリケーション」に移動してくだ�
 
 ## ウェブサイトとサポート
 
-- ウェブサイト：[tizigo.net/ja](https://tizigo.net/ja/)
+- ウェブサイト：[tizigo.app/ja](https://tizigo.app/ja/)
 - 開発元：[VelikSoft Limited](https://veliksoft.com/ja)
 - サポート：[admin@veliksoft.com](mailto:admin@veliksoft.com) · Telegram [@VelikSoft](https://t.me/VelikSoft) · WhatsApp [+852 5331 4846](https://wa.me/85253314846)
 

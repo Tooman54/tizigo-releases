@@ -52,7 +52,7 @@ Não é necessário entrar no GitHub para baixar os arquivos.
 
 ## Site e suporte
 
-- Site: [tizigo.net/pt](https://tizigo.net/pt/)
+- Site: [tizigo.app/pt](https://tizigo.app/pt/)
 - Desenvolvedor: [VelikSoft Limited](https://veliksoft.com/pt)
 - Suporte: [admin@veliksoft.com](mailto:admin@veliksoft.com) · Telegram [@VelikSoft](https://t.me/VelikSoft) · WhatsApp [+852 5331 4846](https://wa.me/85253314846)
 

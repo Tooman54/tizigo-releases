@@ -52,6 +52,6 @@ macOS 13 и новее. Один универсальный пакет для In
 
 ## Сайт и поддержка
 
-- Сайт: [tizigo.net](https://tizigo.net/)
+- Сайт: [tizigo.app](https://tizigo.app/)
 - Разработчик: [VelikSoft Limited](https://veliksoft.com/ru)
 - Поддержка: [admin@veliksoft.com](mailto:admin@veliksoft.com) · Telegram [@VelikSoft](https://t.me/VelikSoft) · WhatsApp [+852 5331 4846](https://wa.me/85253314846)
