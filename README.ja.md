@@ -26,14 +26,14 @@ APKの署名は、以前ここで公開したバージョン133と一致しま�
 
 ## Windows
 
-**バージョン 1.24.43 (203) · 公開テスト版**
+**バージョン 1.24.44 (204) · 公開テスト版**
 
-### [Windows x64インストーラーをダウンロード](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/TiziGo-Setup-1.24.43-build-203-x64.exe)
+### [Windows x64インストーラーをダウンロード](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/TiziGo-Setup-1.24.44-build-204-x64.exe)
 
 Windows 10（ビルド14393）以降、x64。2026年11月25日更新。
 ダウンロードしたEXEを実行してください。VPNには管理者権限が必要です。インストーラーには現在、発行元のデジタル署名がありません。
 
-[Windows インストーラーのチェックサム (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/SHA256SUMS.txt)
+[Windows インストーラーのチェックサム (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/SHA256SUMS-204.txt)
 
 ## macOS
 
@@ -87,14 +87,14 @@ Android 7.0 и новее. Google Play для скачивания и устан
 
 ## Windows
 
-**Версия 1.24.43 (203) · Публичная тестовая сборка**
+**Версия 1.24.44 (204) · Публичная тестовая сборка**
 
-### [Скачать установщик Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/TiziGo-Setup-1.24.43-build-203-x64.exe)
+### [Скачать установщик Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/TiziGo-Setup-1.24.44-build-204-x64.exe)
 
 Windows 10 (сборка 14393) и новее, x64. Обновление от 25.11.2026.
 Запустите скачанный EXE. Для VPN нужны права администратора. Установщик пока без цифровой подписи издателя.
 
-[Контрольная сумма Windows EXE (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/SHA256SUMS.txt)
+[Контрольная сумма Windows EXE (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/SHA256SUMS-204.txt)
 
 ## macOS
 

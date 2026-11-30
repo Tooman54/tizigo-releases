@@ -26,14 +26,14 @@ A assinatura do APK corresponde à versão 133 publicada aqui anteriormente. A v
 
 ## Windows
 
-**Versão 1.24.43 (203) · Versão pública de teste**
+**Versão 1.24.44 (204) · Versão pública de teste**
 
-### [Baixar instalador para Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/TiziGo-Setup-1.24.43-build-203-x64.exe)
+### [Baixar instalador para Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/TiziGo-Setup-1.24.44-build-204-x64.exe)
 
 Windows 10 (build 14393) ou posterior, x64. Atualizado em 25 de novembro de 2026.
 Execute o EXE baixado. A VPN exige privilégios de administrador. O instalador ainda não tem assinatura digital do publicador.
 
-[Soma de verificação do instalador para Windows (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/SHA256SUMS.txt)
+[Soma de verificação do instalador para Windows (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/SHA256SUMS-204.txt)
 
 ## macOS
 
@@ -87,14 +87,14 @@ Android 7.0 и новее. Google Play для скачивания и устан
 
 ## Windows
 
-**Версия 1.24.43 (203) · Публичная тестовая сборка**
+**Версия 1.24.44 (204) · Публичная тестовая сборка**
 
-### [Скачать установщик Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/TiziGo-Setup-1.24.43-build-203-x64.exe)
+### [Скачать установщик Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/TiziGo-Setup-1.24.44-build-204-x64.exe)
 
 Windows 10 (сборка 14393) и новее, x64. Обновление от 25.11.2026.
 Запустите скачанный EXE. Для VPN нужны права администратора. Установщик пока без цифровой подписи издателя.
 
-[Контрольная сумма Windows EXE (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/SHA256SUMS.txt)
+[Контрольная сумма Windows EXE (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/SHA256SUMS-204.txt)
 
 ## macOS
 

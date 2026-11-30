@@ -26,14 +26,14 @@
 
 ## Windows
 
-**الإصدار 1.24.43 (203) · إصدار الاختبار العام**
+**الإصدار 1.24.44 (204) · إصدار الاختبار العام**
 
-### [تنزيل برنامج تثبيت Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/TiziGo-Setup-1.24.43-build-203-x64.exe)
+### [تنزيل برنامج تثبيت Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/TiziGo-Setup-1.24.44-build-204-x64.exe)
 
 يلزم Windows 10 (البنية 14393) أو أحدث، x64. آخر تحديث في 25 نوفمبر 2026.
 شغّل ملف EXE الذي نزلته. يتطلب VPN صلاحيات المسؤول. برنامج التثبيت لا يحمل توقيعًا رقميًا للناشر حاليًا.
 
-[قيمة التحقق لملف تثبيت Windows (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/SHA256SUMS.txt)
+[قيمة التحقق لملف تثبيت Windows (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/SHA256SUMS-204.txt)
 
 ## macOS
 
@@ -87,14 +87,14 @@ Android 7.0 и новее. Google Play для скачивания и устан
 
 ## Windows
 
-**Версия 1.24.43 (203) · Публичная тестовая сборка**
+**Версия 1.24.44 (204) · Публичная тестовая сборка**
 
-### [Скачать установщик Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/TiziGo-Setup-1.24.43-build-203-x64.exe)
+### [Скачать установщик Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/TiziGo-Setup-1.24.44-build-204-x64.exe)
 
 Windows 10 (сборка 14393) и новее, x64. Обновление от 25.11.2026.
 Запустите скачанный EXE. Для VPN нужны права администратора. Установщик пока без цифровой подписи издателя.
 
-[Контрольная сумма Windows EXE (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.43-build-203-preview/SHA256SUMS.txt)
+[Контрольная сумма Windows EXE (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.44-build-204-preview/SHA256SUMS-204.txt)
 
 ## macOS
 
