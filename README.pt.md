@@ -4,18 +4,18 @@
 
 ## Android
 
-**Versão 1.30.9 (143)**
+**Versão 1.30.19 (159)**
 
 Android 7.0 ou posterior. O Google Play não é necessário para baixar ou instalar o APK.
 Escolha um arquivo. Se não souber a arquitetura do dispositivo, baixe o APK universal.
 
 | Variante | Dispositivos | Tamanho | Baixar |
 | --- | --- | --- | --- |
-| Universal | Todas as arquiteturas compatíveis | 110.8 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-universal.apk) |
-| ARM64 | A maioria dos celulares e tablets modernos | 37.2 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-arm64-v8a.apk) |
-| ARMv7 | Dispositivos ARM de 32 bits | 37.0 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-armeabi-v7a.apk) |
-| x86_64 | Dispositivos Intel/AMD de 64 bits e emuladores | 38.7 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-x86_64.apk) |
-| x86 | Dispositivos Intel de 32 bits e emuladores | 39.6 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-x86.apk) |
+| Universal | Todas as arquiteturas compatíveis | 111.1 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
+| ARM64 | A maioria dos celulares e tablets modernos | 37.6 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
+| ARMv7 | Dispositivos ARM de 32 bits | 37.4 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
+| x86_64 | Dispositivos Intel/AMD de 64 bits e emuladores | 39.1 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
+| x86 | Dispositivos Intel de 32 bits e emuladores | 40.0 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
 
 <details>
 <summary>Atualizar um APK instalado</summary>
@@ -46,7 +46,7 @@ Extraia o ZIP e mova o TiziGo para Aplicativos. O aplicativo é assinado com Dev
 
 ---
 
-[Detalhes da versão e código-fonte GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-11-05) · [Somas SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/SHA256SUMS.txt) · [Todas as versões](https://github.com/Tooman54/tizigo-releases/releases)
+[Detalhes da versão e código-fonte GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-12-03) · [Somas SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/SHA256SUMS.txt) · [Todas as versões](https://github.com/Tooman54/tizigo-releases/releases)
 
 Não é necessário entrar no GitHub para baixar os arquivos.
 
@@ -65,18 +65,18 @@ Não é necessário entrar no GitHub para baixar os arquivos.
 
 ## Android
 
-**Версия 1.30.9 (143)**
+**Версия 1.30.19 (159)**
 
 Android 7.0 и новее. Google Play для скачивания и установки APK не требуется.
 Выберите один файл. Если не знаете архитектуру устройства, скачайте универсальный APK.
 
 | Вариант | Для каких устройств | Размер | Скачать |
 | --- | --- | --- | --- |
-| Универсальный | Все поддерживаемые архитектуры | 110.8 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-universal.apk) |
-| ARM64 | Большинство современных телефонов и планшетов | 37.2 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-arm64-v8a.apk) |
-| ARMv7 | 32-битные ARM-устройства | 37.0 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-armeabi-v7a.apk) |
-| x86_64 | 64-битные Intel/AMD-устройства и эмуляторы | 38.7 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-x86_64.apk) |
-| x86 | 32-битные Intel-устройства и эмуляторы | 39.6 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/TiziGo-1.30.9-play-x86.apk) |
+| Универсальный | Все поддерживаемые архитектуры | 111.1 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
+| ARM64 | Большинство современных телефонов и планшетов | 37.6 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
+| ARMv7 | 32-битные ARM-устройства | 37.4 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
+| x86_64 | 64-битные Intel/AMD-устройства и эмуляторы | 39.1 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
+| x86 | 32-битные Intel-устройства и эмуляторы | 40.0 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
 
 <details>
 <summary>Обновление ранее установленного APK</summary>
@@ -107,7 +107,7 @@ macOS 13 и новее. Один универсальный пакет для In
 
 ---
 
-[Сведения о выпуске и исходники GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-11-05) · [Контрольные суммы SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-11-05/SHA256SUMS.txt) · [Все выпуски](https://github.com/Tooman54/tizigo-releases/releases)
+[Сведения о выпуске и исходники GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-12-03) · [Контрольные суммы SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/SHA256SUMS.txt) · [Все выпуски](https://github.com/Tooman54/tizigo-releases/releases)
 
 Скачать файлы можно без входа в GitHub.
 
