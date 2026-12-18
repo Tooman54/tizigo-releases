@@ -1,0 +1,29 @@
+name: Ссылки на выпуск TiziGo для Mac
+on:
+  release:
+    types: [published, released]
+permissions: {}
+concurrency:
+  group: macos-download-${{ github.event.release.id }}
+  cancel-in-progress: false
+
+jobs:
+  links:
+    if: github.repository == 'Tooman54/tizigo-releases' && startsWith(github.event.release.tag_name, 'macos-v') && !github.event.release.prerelease && !github.event.release.draft
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: main
+      - name: Проверить общедоступный ZIP и обновить только разделы macOS
+        run: |
+          set -euo pipefail
+          python3 -I -B .github/macos_download.py
+          git diff --check
+          git add -- README*.md
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Обновить ссылки macOS после проверки ZIP'
+          git push origin HEAD:main
