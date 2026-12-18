@@ -37,16 +37,16 @@ Windows 10（ビルド14393）以降、x64。2026年12月10日更新。
 
 ## macOS
 
-**バージョン 1.24.0 (429)**
+**バージョン 1.24.6 (444)**
 
-### [macOS版をダウンロード — IntelとApple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.0-build-429/TiziGo-Mac-1.24.0-429-universal.zip)
+### [macOS版をダウンロード — IntelとApple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
 
 macOS 13以降。IntelとApple Siliconに対応するユニバーサルパッケージです。
 ZIPを展開し、TiziGoを「アプリケーション」に移動してください。Developer IDで署名され、Appleの公証を受けています。
 
 ---
 
-[リリース情報とGPLソース](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-12-03) · [SHA-256チェックサム](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/SHA256SUMS.txt) · [すべてのリリース](https://github.com/Tooman54/tizigo-releases/releases)
+[リリース情報とGPLソース](https://github.com/Tooman54/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [SHA-256チェックサム](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [すべてのリリース](https://github.com/Tooman54/tizigo-releases/releases)
 
 ファイルのダウンロードにGitHubへのログインは必要ありません。
 
@@ -98,16 +98,16 @@ Windows 10 (сборка 14393) и новее, x64. Обновление от 10
 
 ## macOS
 
-**Версия 1.24.0 (429)**
+**Версия 1.24.6 (444)**
 
-### [Скачать для macOS — Intel и Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.0-build-429/TiziGo-Mac-1.24.0-429-universal.zip)
+### [Скачать для macOS — Intel и Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
 
 macOS 13 и новее. Один универсальный пакет для Intel и Apple Silicon.
 Распакуйте ZIP и перенесите TiziGo в «Программы». Приложение подписано Developer ID и прошло нотариализацию Apple.
 
 ---
 
-[Сведения о выпуске и исходники GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-12-03) · [Контрольные суммы SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/SHA256SUMS.txt) · [Все выпуски](https://github.com/Tooman54/tizigo-releases/releases)
+[Сведения о выпуске и исходники GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Контрольные суммы SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Все выпуски](https://github.com/Tooman54/tizigo-releases/releases)
 
 Скачать файлы можно без входа в GitHub.
 

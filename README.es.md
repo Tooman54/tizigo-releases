@@ -37,16 +37,16 @@ Ejecute el EXE descargado. La VPN requiere permisos de administrador. El instala
 
 ## macOS
 
-**Versión 1.24.0 (429)**
+**Versión 1.24.6 (444)**
 
-### [Descargar para macOS — Intel y Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.0-build-429/TiziGo-Mac-1.24.0-429-universal.zip)
+### [Descargar para macOS — Intel y Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
 
 macOS 13 o posterior. Un paquete universal para Intel y Apple Silicon.
 Descomprima el ZIP y mueva TiziGo a Aplicaciones. La aplicación está firmada con Developer ID y notarizada por Apple.
 
 ---
 
-[Detalles de la versión y código fuente GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-12-03) · [Sumas SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/SHA256SUMS.txt) · [Todas las versiones](https://github.com/Tooman54/tizigo-releases/releases)
+[Detalles de la versión y código fuente GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Sumas SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Todas las versiones](https://github.com/Tooman54/tizigo-releases/releases)
 
 No es necesario iniciar sesión en GitHub para descargar los archivos.
 
@@ -98,16 +98,16 @@ Windows 10 (сборка 14393) и новее, x64. Обновление от 10
 
 ## macOS
 
-**Версия 1.24.0 (429)**
+**Версия 1.24.6 (444)**
 
-### [Скачать для macOS — Intel и Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.0-build-429/TiziGo-Mac-1.24.0-429-universal.zip)
+### [Скачать для macOS — Intel и Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
 
 macOS 13 и новее. Один универсальный пакет для Intel и Apple Silicon.
 Распакуйте ZIP и перенесите TiziGo в «Программы». Приложение подписано Developer ID и прошло нотариализацию Apple.
 
 ---
 
-[Сведения о выпуске и исходники GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/downloads-2026-12-03) · [Контрольные суммы SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/SHA256SUMS.txt) · [Все выпуски](https://github.com/Tooman54/tizigo-releases/releases)
+[Сведения о выпуске и исходники GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Контрольные суммы SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Все выпуски](https://github.com/Tooman54/tizigo-releases/releases)
 
 Скачать файлы можно без входа в GitHub.
 
