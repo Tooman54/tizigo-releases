@@ -4,14 +4,8 @@
 
 ## Android
 
-[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo) · [APK 1.30.9 · 05.11.2026](https://github.com/VelikSoft/tizigo-releases/releases/tag/downloads-2026-11-05)
+[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo)
 
-<details>
-<summary>Updating an installed APK</summary>
-
-The APK signature matches version 133 previously published here. The Google Play version has a different signature. If signatures do not match, preserve the app and its data and use the original update channel.
-
-</details>
 
 ## Windows
 
@@ -54,14 +48,8 @@ No GitHub login is required to download the files.
 
 ## Android
 
-[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo) · [APK 1.30.9 · 05.11.2026](https://github.com/VelikSoft/tizigo-releases/releases/tag/downloads-2026-11-05)
+[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo)
 
-<details>
-<summary>Обновление ранее установленного APK</summary>
-
-Подпись APK совпадает с прежней версией 133 с этой страницы. Версия из Google Play имеет другую подпись. При несовпадении подписи сохраните приложение и его данные и используйте исходный канал обновления.
-
-</details>
 
 ## Windows
 

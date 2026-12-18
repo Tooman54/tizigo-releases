@@ -4,14 +4,8 @@
 
 ## Android
 
-[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo) · [APK 1.30.9 · 05.11.2026](https://github.com/VelikSoft/tizigo-releases/releases/tag/downloads-2026-11-05)
+[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo)
 
-<details>
-<summary>インストール済みAPKの更新</summary>
-
-APKの署名は、以前ここで公開したバージョン133と一致します。Google Play版の署名は異なります。署名が一致しない場合はアプリとデータを保持し、元の更新経路を利用してください。
-
-</details>
 
 ## Windows
 
@@ -54,14 +48,8 @@ ZIPを展開し、TiziGoを「アプリケーション」に移動してくだ�
 
 ## Android
 
-[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo) · [APK 1.30.9 · 05.11.2026](https://github.com/VelikSoft/tizigo-releases/releases/tag/downloads-2026-11-05)
+[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo)
 
-<details>
-<summary>Обновление ранее установленного APK</summary>
-
-Подпись APK совпадает с прежней версией 133 с этой страницы. Версия из Google Play имеет другую подпись. При несовпадении подписи сохраните приложение и его данные и используйте исходный канал обновления.
-
-</details>
 
 ## Windows
 
