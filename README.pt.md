@@ -11,11 +11,11 @@ Escolha um arquivo. Se não souber a arquitetura do dispositivo, baixe o APK uni
 
 | Variante | Dispositivos | Tamanho | Baixar |
 | --- | --- | --- | --- |
-| Universal | Todas as arquiteturas compatíveis | 111.1 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
-| ARM64 | A maioria dos celulares e tablets modernos | 37.6 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
-| ARMv7 | Dispositivos ARM de 32 bits | 37.4 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
-| x86_64 | Dispositivos Intel/AMD de 64 bits e emuladores | 39.1 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
-| x86 | Dispositivos Intel de 32 bits e emuladores | 40.0 MB | [Baixar APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
+| Universal | Todas as arquiteturas compatíveis | 111.1 MB | [Baixar APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
+| ARM64 | A maioria dos celulares e tablets modernos | 37.6 MB | [Baixar APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
+| ARMv7 | Dispositivos ARM de 32 bits | 37.4 MB | [Baixar APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
+| x86_64 | Dispositivos Intel/AMD de 64 bits e emuladores | 39.1 MB | [Baixar APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
+| x86 | Dispositivos Intel de 32 bits e emuladores | 40.0 MB | [Baixar APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
 
 <details>
 <summary>Atualizar um APK instalado</summary>
@@ -28,25 +28,25 @@ A assinatura do APK corresponde à versão 133 publicada aqui anteriormente. A v
 
 **Versão 1.24.45 (205)**
 
-### [Baixar instalador para Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
+### [Baixar instalador para Windows x64](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
 
 Windows 10 (build 14393) ou posterior, x64. Atualizado em 10 de dezembro de 2026.
 Execute o EXE baixado. A VPN exige privilégios de administrador. O instalador ainda não tem assinatura digital do publicador.
 
-[Soma de verificação do instalador para Windows (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
+[Soma de verificação do instalador para Windows (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
 
 ## macOS
 
 **Versão 1.24.6 (444)**
 
-### [Baixar para macOS — Intel e Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
+### [Baixar para macOS — Intel e Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
 
 macOS 13 ou posterior. Um pacote universal para Intel e Apple Silicon.
 Extraia o ZIP e mova o TiziGo para Aplicativos. O aplicativo é assinado com Developer ID e autenticado pela Apple.
 
 ---
 
-[Detalhes da versão e código-fonte GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Somas SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Todas as versões](https://github.com/Tooman54/tizigo-releases/releases)
+[Detalhes da versão e código-fonte GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Somas SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Todas as versões](https://github.com/VelikSoft/tizigo-releases/releases)
 
 Não é necessário entrar no GitHub para baixar os arquivos.
 
@@ -72,11 +72,11 @@ Android 7.0 и новее. Google Play для скачивания и устан
 
 | Вариант | Для каких устройств | Размер | Скачать |
 | --- | --- | --- | --- |
-| Универсальный | Все поддерживаемые архитектуры | 111.1 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
-| ARM64 | Большинство современных телефонов и планшетов | 37.6 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
-| ARMv7 | 32-битные ARM-устройства | 37.4 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
-| x86_64 | 64-битные Intel/AMD-устройства и эмуляторы | 39.1 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
-| x86 | 32-битные Intel-устройства и эмуляторы | 40.0 MB | [Скачать APK](https://github.com/Tooman54/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
+| Универсальный | Все поддерживаемые архитектуры | 111.1 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
+| ARM64 | Большинство современных телефонов и планшетов | 37.6 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
+| ARMv7 | 32-битные ARM-устройства | 37.4 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
+| x86_64 | 64-битные Intel/AMD-устройства и эмуляторы | 39.1 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
+| x86 | 32-битные Intel-устройства и эмуляторы | 40.0 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
 
 <details>
 <summary>Обновление ранее установленного APK</summary>
@@ -89,25 +89,25 @@ Android 7.0 и новее. Google Play для скачивания и устан
 
 **Версия 1.24.45 (205)**
 
-### [Скачать установщик Windows x64](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
+### [Скачать установщик Windows x64](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/TiziGo-Setup-1.24.45-build-205-x64.exe)
 
 Windows 10 (сборка 14393) и новее, x64. Обновление от 10.12.2026.
 Запустите скачанный EXE. Для VPN нужны права администратора. Установщик пока без цифровой подписи издателя.
 
-[Контрольная сумма Windows EXE (SHA-256)](https://github.com/Tooman54/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
+[Контрольная сумма Windows EXE (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/windows-v1.24.45-build-205-preview/SHA256SUMS-205.txt)
 
 ## macOS
 
 **Версия 1.24.6 (444)**
 
-### [Скачать для macOS — Intel и Apple Silicon](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
+### [Скачать для macOS — Intel и Apple Silicon](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/TiziGo-Mac-1.24.6-444-universal.zip)
 
 macOS 13 и новее. Один универсальный пакет для Intel и Apple Silicon.
 Распакуйте ZIP и перенесите TiziGo в «Программы». Приложение подписано Developer ID и прошло нотариализацию Apple.
 
 ---
 
-[Сведения о выпуске и исходники GPL](https://github.com/Tooman54/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Контрольные суммы SHA-256](https://github.com/Tooman54/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Все выпуски](https://github.com/Tooman54/tizigo-releases/releases)
+[Сведения о выпуске и исходники GPL](https://github.com/VelikSoft/tizigo-releases/releases/tag/macos-v1.24.6-build-444) · [Контрольные суммы SHA-256](https://github.com/VelikSoft/tizigo-releases/releases/download/macos-v1.24.6-build-444/SHA256SUMS.txt) · [Все выпуски](https://github.com/VelikSoft/tizigo-releases/releases)
 
 Скачать файлы можно без входа в GitHub.
 

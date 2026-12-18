@@ -9,7 +9,7 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-BASE = "https://github.com/Tooman54/tizigo-releases/releases"
+BASE = "https://github.com/VelikSoft/tizigo-releases/releases"
 TAG = re.compile(r"macos-v(\d+\.\d+\.\d+)-build-(\d+)")
 SECTION = re.compile(r"^## macOS\n.*?(?=^## |\Z)", re.M | re.S)
 VERSION = re.compile(r"^\*\*[^\n]*? (\d+\.\d+\.\d+) \((\d+)\)\*\*$", re.M)
