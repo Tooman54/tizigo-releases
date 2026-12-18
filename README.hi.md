@@ -4,18 +4,7 @@
 
 ## Android
 
-**संस्करण 1.30.19 (159)**
-
-Android 7.0 या नया संस्करण आवश्यक है। APK डाउनलोड या इंस्टॉल करने के लिए Google Play आवश्यक नहीं है।
-एक फ़ाइल चुनें। यदि डिवाइस का आर्किटेक्चर नहीं जानते, तो यूनिवर्सल APK डाउनलोड करें।
-
-| प्रकार | डिवाइस | आकार | डाउनलोड |
-| --- | --- | --- | --- |
-| यूनिवर्सल | सभी समर्थित आर्किटेक्चर | 111.1 MB | [डाउनलोड APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
-| ARM64 | अधिकांश आधुनिक फ़ोन और टैबलेट | 37.6 MB | [डाउनलोड APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
-| ARMv7 | 32-बिट ARM डिवाइस | 37.4 MB | [डाउनलोड APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
-| x86_64 | 64-बिट Intel/AMD डिवाइस और एमुलेटर | 39.1 MB | [डाउनलोड APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
-| x86 | 32-बिट Intel डिवाइस और एमुलेटर | 40.0 MB | [डाउनलोड APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
+[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo) · [APK 1.30.9 · 05.11.2026](https://github.com/VelikSoft/tizigo-releases/releases/tag/downloads-2026-11-05)
 
 <details>
 <summary>इंस्टॉल किए गए APK को अपडेट करना</summary>
@@ -65,18 +54,7 @@ ZIP निकालें और TiziGo को Applications में ले ज
 
 ## Android
 
-**Версия 1.30.19 (159)**
-
-Android 7.0 и новее. Google Play для скачивания и установки APK не требуется.
-Выберите один файл. Если не знаете архитектуру устройства, скачайте универсальный APK.
-
-| Вариант | Для каких устройств | Размер | Скачать |
-| --- | --- | --- | --- |
-| Универсальный | Все поддерживаемые архитектуры | 111.1 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-universal.apk) |
-| ARM64 | Большинство современных телефонов и планшетов | 37.6 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-arm64-v8a.apk) |
-| ARMv7 | 32-битные ARM-устройства | 37.4 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-armeabi-v7a.apk) |
-| x86_64 | 64-битные Intel/AMD-устройства и эмуляторы | 39.1 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86_64.apk) |
-| x86 | 32-битные Intel-устройства и эмуляторы | 40.0 MB | [Скачать APK](https://github.com/VelikSoft/tizigo-releases/releases/download/downloads-2026-12-03/TiziGo-1.30.19-play-x86.apk) |
+[Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo) · [APK 1.30.9 · 05.11.2026](https://github.com/VelikSoft/tizigo-releases/releases/tag/downloads-2026-11-05)
 
 <details>
 <summary>Обновление ранее установленного APK</summary>
