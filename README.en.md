@@ -6,6 +6,14 @@
 
 [Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo)
 
+**APK 1.30.25 (165)**
+
+### [Download APK for Android](https://github.com/VelikSoft/tizigo-releases/releases/download/android-v1.30.25-build-165/TiziGo-1.30.25-165-universal.apk)
+
+Android 7.0 or later. One APK for all phones and tablets, 106 MB.
+If TiziGo was installed from Google Play, update it there: the Google Play version has a different signature.
+
+[APK checksum (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/android-v1.30.25-build-165/SHA256SUMS.txt)
 
 ## Windows
 
@@ -50,6 +58,14 @@ No GitHub login is required to download the files.
 
 [Google Play](https://play.google.com/store/apps/details?id=com.veliksoft.tizigo)
 
+**APK 1.30.25 (165)**
+
+### [Скачать APK для Android](https://github.com/VelikSoft/tizigo-releases/releases/download/android-v1.30.25-build-165/TiziGo-1.30.25-165-universal.apk)
+
+Android 7.0 и новее. Один APK для всех телефонов и планшетов, 106 МБ.
+Если TiziGo установлен из Google Play, обновляйте его там: у версии из Google Play другая подпись.
+
+[Контрольная сумма APK (SHA-256)](https://github.com/VelikSoft/tizigo-releases/releases/download/android-v1.30.25-build-165/SHA256SUMS.txt)
 
 ## Windows
 
